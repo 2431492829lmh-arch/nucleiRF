@@ -1,0 +1,8 @@
+^README[.]Rmd$
+^README[.]md$
+^LICENSE[.]md$
+^.*[.]Rproj$
+^[.]Rproj[.]user$
+^[.]gitignore$
+^[.]github$
+^tools$

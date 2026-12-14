@@ -1,0 +1,23 @@
+Package: nucleiRF
+Type: Package
+Title: Classify Breast Tumours from Nuclear Morphology
+Version: 1.0.0
+Authors@R: c(
+    person(given = "Ziyi", family = "Qiu", role = "aut"),
+    person(given = "Qianjun", family = "Zhen", role = "aut"),
+    person(given = "Muhan", family = "Li", role = c("aut", "cre"),
+           email = "muhan.li24@student.xjtlu.edu.cn"))
+URL: https://github.com/2431492829lmh-arch/nucleiRF
+Description: Classifies breast tumour samples using the trained BIO215
+    random forest and 30 nuclear measurements from fine needle aspirates.
+    Provides class labels, optional vote fractions and two worked examples
+    that reproduce the companion Shiny application. Intended for teaching.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports:
+    randomForest (>= 4.6-14),
+    stats,
+    utils
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
