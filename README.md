@@ -129,7 +129,7 @@ Only the held-out 113 rows are used for the confusion matrix.
 | Author       | Contribution                           |
 |:-------------|:---------------------------------------|
 | Ziyi Qiu     | Random forest modelling and evaluation |
-| Qianjun Zhen | Shiny application                      |
+| Qianyun Zheng | Shiny application                      |
 | Muhan Li     | R package development and maintenance  |
 
 ## Data and licence

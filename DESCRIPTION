@@ -4,7 +4,7 @@ Title: Classify Breast Tumours from Nuclear Morphology
 Version: 1.0.0
 Authors@R: c(
     person(given = "Ziyi", family = "Qiu", role = "aut"),
-    person(given = "Qianjun", family = "Zhen", role = "aut"),
+    person(given = "Qianyun", family = "Zheng", role = "aut"),
     person(given = "Muhan", family = "Li", role = c("aut", "cre"),
            email = "muhan.li24@student.xjtlu.edu.cn"))
 URL: https://github.com/2431492829lmh-arch/nucleiRF
